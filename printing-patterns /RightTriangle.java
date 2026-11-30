@@ -1,0 +1,24 @@
+/*
+Problem: Right Triangle Pattern
+Input: n = 4
+
+Output:
+* 
+* * 
+* * * 
+* * * * 
+
+*/
+class Main {
+    public static void main(String[] args) {
+        pattern(4);
+    }
+    static void pattern(int n){
+        for (int row = 1; row <= n; row++){
+            for (int col = 1; col <= row; col++){
+                System.out.print("* ");
+            }
+            System.out.println();
+        }
+    }
+}
