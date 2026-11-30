@@ -12,7 +12,7 @@
 ## Printing Patterns
 
 <!-- PATTERN-LIST:START -->
-_No patterns available yet._
+- [`Diamond.java`](printing-patterns/Diamond.java) — Diamond
 <!-- PATTERN-LIST:END -->
 
 </div>
