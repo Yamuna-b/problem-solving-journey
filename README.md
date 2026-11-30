@@ -1,2 +1,18 @@
-# dsa-journey
-Daily practice for data structures, algorithms, and coding interviews. Includes LeetCode, HackerRank, algorithm patterns, notes, and progress tracking.
+<div align="center">
+
+# Problem Solving Journey
+
+**Daily Java practice for DSA, coding interviews, and problem solving.**
+
+![Java](https://img.shields.io/badge/Language-Java-orange?style=for-the-badge&logo=openjdk)
+![GitHub last commit](https://img.shields.io/github/last-commit/Yamuna-b/problem-solving-journey?style=for-the-badge)
+![Repo Size](https://img.shields.io/github/repo-size/Yamuna-b/problem-solving-journey?style=for-the-badge)
+![Commit Activity](https://img.shields.io/github/commit-activity/m/Yamuna-b/problem-solving-journey?style=for-the-badge)
+
+## Printing Patterns
+
+<!-- PATTERN-LIST:START -->
+_No patterns available yet._
+<!-- PATTERN-LIST:END -->
+
+</div>
