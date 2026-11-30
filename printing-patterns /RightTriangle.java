@@ -1,17 +1,18 @@
 /*
 Problem: Right Triangle Pattern
-Input: n = 4
+Input: n = 5
 
 Output:
 * 
 * * 
 * * * 
 * * * * 
+* * * * *
 
 */
 class Main {
     public static void main(String[] args) {
-        pattern(4);
+        pattern(5);
     }
     static void pattern(int n){
         for (int row = 1; row <= n; row++){
