@@ -1,4 +1,4 @@
-name: Update pattern list
+name: Update pattern cards
 
 on:
   push:
@@ -17,7 +17,7 @@ jobs:
       - name: Checkout repository
         uses: actions/checkout@v4
 
-      - name: Update README pattern list
+      - name: Update README pattern cards
         run: |
           python3 - <<'EOF'
           from pathlib import Path
@@ -27,18 +27,49 @@ jobs:
 
           files = sorted(folder.glob("*.java")) if folder.exists() else []
 
-          if files:
-              lines = []
-              for file in files:
-                  name = file.stem.replace("_", " ")
-                  lines.append(f"- [`{file.name}`]({file.as_posix()}) — {name}")
+          colors = [
+              "blue", "green", "orange", "purple", "red",
+              "yellowgreen", "blueviolet", "critical", "informational"
+          ]
 
-              content = "\n".join(lines)
+          if files:
+              cards = []
+              row = []
+
+              for index, file in enumerate(files):
+                  name = file.stem.replace("_", " ")
+                  color = colors[index % len(colors)]
+                  badge = (
+                      f"https://img.shields.io/badge/"
+                      f"{name.replace(' ', '_')}-{color}"
+                      f"?style=for-the-badge"
+                  )
+
+                  card = (
+                      '<td align="center">'
+                      f'<a href="{file.as_posix()}">'
+                      f'<img src="{badge}" alt="{name}" /></a><br/>'
+                      f'<sub>✨ {name}</sub>'
+                      '</td>'
+                  )
+
+                  row.append(card)
+
+                  if len(row) == 3:
+                      cards.append("<tr>" + "".join(row) + "</tr>")
+                      row = []
+
+              if row:
+                  while len(row) < 3:
+                      row.append('<td></td>')
+                  cards.append("<tr>" + "".join(row) + "</tr>")
+
+              content = "<table>\n" + "\n".join(cards) + "\n</table>"
           else:
               content = "_No patterns available yet._"
 
-          start = "<!-- PATTERN-LIST:START -->"
-          end = "<!-- PATTERN-LIST:END -->"
+          start = "<!-- PATTERN-CARDS:START -->"
+          end = "<!-- PATTERN-CARDS:END -->"
 
           text = readme.read_text()
           new_section = f"{start}\n{content}\n{end}"
@@ -62,6 +93,6 @@ jobs:
             echo "No README changes"
           else
             git add README.md
-            git commit -m "Update pattern list automatically"
+            git commit -m "Update pattern cards automatically"
             git push
           fi
