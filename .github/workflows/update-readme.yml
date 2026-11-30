@@ -1,0 +1,67 @@
+name: Update pattern list
+
+on:
+  push:
+    branches:
+      - main
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update-readme:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Update README pattern list
+        run: |
+          python3 - <<'EOF'
+          from pathlib import Path
+
+          folder = Path("printing-patterns")
+          readme = Path("README.md")
+
+          files = sorted(folder.glob("*.java")) if folder.exists() else []
+
+          if files:
+              lines = []
+              for file in files:
+                  name = file.stem.replace("_", " ")
+                  lines.append(f"- [`{file.name}`]({file.as_posix()}) — {name}")
+
+              content = "\n".join(lines)
+          else:
+              content = "_No patterns available yet._"
+
+          start = "<!-- PATTERN-LIST:START -->"
+          end = "<!-- PATTERN-LIST:END -->"
+
+          text = readme.read_text()
+          new_section = f"{start}\n{content}\n{end}"
+
+          if start in text and end in text:
+              before = text.split(start)[0]
+              after = text.split(end)[1]
+              updated = before + new_section + after
+          else:
+              updated = text.rstrip() + "\n\n" + new_section + "\n"
+
+          readme.write_text(updated)
+          EOF
+
+      - name: Commit updated README
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+          if git diff --quiet README.md; then
+            echo "No README changes"
+          else
+            git add README.md
+            git commit -m "Update pattern list automatically"
+            git push
+          fi
