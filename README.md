@@ -14,6 +14,7 @@
 <!-- PATTERN-LIST:START -->
 - [`Diamond.java`](printing-patterns/Diamond.java) — Diamond
 - [`HalfDiamonds.java`](printing-patterns/HalfDiamonds.java) — HalfDiamonds
+- [`InvertedRightTriangle.java`](printing-patterns/InvertedRightTriangle.java) — InvertedRightTriangle
 <!-- PATTERN-LIST:END -->
 
 </div>
