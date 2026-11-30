@@ -9,14 +9,13 @@ Output:
   32123
    212
     1
-
 */
 class Main {
     public static void main(String[] args) {
         pattern(4);
     }
     static void pattern(int n){
-        for (int row = 1; row <= 2 * n; row++){
+        for (int row = 1; row <= 2 * n-1; row++){
             int elementsInRow = row > n ? 2 * n - row : row;
             for(int space = 0; space <= n - elementsInRow; space++){
                 System.out.print(" ");
