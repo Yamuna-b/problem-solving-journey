@@ -1,24 +1,21 @@
 <div align="center">
 
-# Problem Solving Journey
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6a11cb,100:2575fc&height=180&section=header&text=Problem%20Solving%20Journey&fontSize=38&fontColor=ffffff&animation=fadeIn&desc=Java%20•%20DSA%20•%20Coding%20Interviews&descSize=18&descAlignY=65" width="100%" />
 
-**Daily Java practice for DSA, coding interviews, and problem solving.**
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=Daily+Java+Practice;DSA+and+Problem+Solving;Pattern+Printing+Journey;Coding+Interview+Preparation" alt="Typing SVG" />
 
 ![Java](https://img.shields.io/badge/Language-Java-orange?style=for-the-badge&logo=openjdk)
 ![GitHub last commit](https://img.shields.io/github/last-commit/Yamuna-b/problem-solving-journey?style=for-the-badge)
-![Repo Size](https://img.shields.io/github/repo-size/Yamuna-b/problem-solving-journey?style=for-the-badge)
 ![Commit Activity](https://img.shields.io/github/commit-activity/m/Yamuna-b/problem-solving-journey?style=for-the-badge)
 
 ## Printing Patterns
 
-<!-- PATTERN-LIST:START -->
-- [`Diamond.java`](printing-patterns/Diamond.java) — Diamond
-- [`HalfDiamonds.java`](printing-patterns/HalfDiamonds.java) — HalfDiamonds
-- [`InvertedRightTriangle.java`](printing-patterns/InvertedRightTriangle.java) — InvertedRightTriangle
-- [`NumberHalfDiamond.java`](printing-patterns/NumberHalfDiamond.java) — NumberHalfDiamond
-- [`NumberPalindromePyramid.java`](printing-patterns/NumberPalindromePyramid.java) — NumberPalindromePyramid
-- [`RightTriangle.java`](printing-patterns/RightTriangle.java) — RightTriangle
-- [`Square.java`](printing-patterns/Square.java) — Square
-<!-- PATTERN-LIST:END -->
+Explore Java pattern programs with clean code and expected output.
+
+<!-- PATTERN-CARDS:START -->
+_No patterns available yet._
+<!-- PATTERN-CARDS:END -->
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2575fc,100:6a11cb&height=120&section=footer" width="100%" />
 
 </div>
