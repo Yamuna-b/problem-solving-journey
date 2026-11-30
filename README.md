@@ -13,7 +13,11 @@
 Explore Java pattern programs with clean code and expected output.
 
 <!-- PATTERN-CARDS:START -->
-_No patterns available yet._
+<table>
+<tr><td align="center"><a href="printing-patterns/Diamond.java"><img src="https://img.shields.io/badge/Diamond-blue?style=for-the-badge" alt="Diamond" /></a><br/><sub>✨ Diamond</sub></td><td align="center"><a href="printing-patterns/HalfDiamonds.java"><img src="https://img.shields.io/badge/HalfDiamonds-green?style=for-the-badge" alt="HalfDiamonds" /></a><br/><sub>✨ HalfDiamonds</sub></td><td align="center"><a href="printing-patterns/InvertedRightTriangle.java"><img src="https://img.shields.io/badge/InvertedRightTriangle-orange?style=for-the-badge" alt="InvertedRightTriangle" /></a><br/><sub>✨ InvertedRightTriangle</sub></td></tr>
+<tr><td align="center"><a href="printing-patterns/NumberHalfDiamond.java"><img src="https://img.shields.io/badge/NumberHalfDiamond-purple?style=for-the-badge" alt="NumberHalfDiamond" /></a><br/><sub>✨ NumberHalfDiamond</sub></td><td align="center"><a href="printing-patterns/NumberPalindromePyramid.java"><img src="https://img.shields.io/badge/NumberPalindromePyramid-red?style=for-the-badge" alt="NumberPalindromePyramid" /></a><br/><sub>✨ NumberPalindromePyramid</sub></td><td align="center"><a href="printing-patterns/RightTriangle.java"><img src="https://img.shields.io/badge/RightTriangle-yellowgreen?style=for-the-badge" alt="RightTriangle" /></a><br/><sub>✨ RightTriangle</sub></td></tr>
+<tr><td align="center"><a href="printing-patterns/Square.java"><img src="https://img.shields.io/badge/Square-blueviolet?style=for-the-badge" alt="Square" /></a><br/><sub>✨ Square</sub></td><td></td><td></td></tr>
+</table>
 <!-- PATTERN-CARDS:END -->
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2575fc,100:6a11cb&height=120&section=footer" width="100%" />
