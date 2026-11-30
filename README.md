@@ -10,8 +10,6 @@
 
 ## Printing Patterns
 
-Explore Java pattern programs with clean code and expected output.
-
 <!-- PATTERN-CARDS:START -->
 <table>
 <tr><td align="center"><a href="printing-patterns/Diamond.java"><img src="https://img.shields.io/badge/Diamond-blue?style=for-the-badge" alt="Diamond" /></a><br/><sub>✨ Diamond</sub></td><td align="center"><a href="printing-patterns/HalfDiamonds.java"><img src="https://img.shields.io/badge/HalfDiamonds-green?style=for-the-badge" alt="HalfDiamonds" /></a><br/><sub>✨ HalfDiamonds</sub></td><td align="center"><a href="printing-patterns/InvertedRightTriangle.java"><img src="https://img.shields.io/badge/InvertedRightTriangle-orange?style=for-the-badge" alt="InvertedRightTriangle" /></a><br/><sub>✨ InvertedRightTriangle</sub></td></tr>
