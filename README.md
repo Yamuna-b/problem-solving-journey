@@ -16,6 +16,7 @@
 - [`HalfDiamonds.java`](printing-patterns/HalfDiamonds.java) — HalfDiamonds
 - [`InvertedRightTriangle.java`](printing-patterns/InvertedRightTriangle.java) — InvertedRightTriangle
 - [`NumberHalfDiamond.java`](printing-patterns/NumberHalfDiamond.java) — NumberHalfDiamond
+- [`NumberPalindromePyramid.java`](printing-patterns/NumberPalindromePyramid.java) — NumberPalindromePyramid
 <!-- PATTERN-LIST:END -->
 
 </div>
