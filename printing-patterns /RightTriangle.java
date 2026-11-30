@@ -1,5 +1,4 @@
 /*
-Problem: Right Triangle Pattern
 Input: n = 5
 
 Output:
