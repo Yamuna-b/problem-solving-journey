@@ -12,13 +12,7 @@
 ## Printing Patterns
 
 <!-- PATTERN-LIST:START -->
-- [`Diamond.java`](printing-patterns/Diamond.java) — Diamond
-- [`HalfDiamonds.java`](printing-patterns/HalfDiamonds.java) — HalfDiamonds
-- [`InvertedRightTriangle.java`](printing-patterns/InvertedRightTriangle.java) — InvertedRightTriangle
-- [`NumberHalfDiamond.java`](printing-patterns/NumberHalfDiamond.java) — NumberHalfDiamond
-- [`NumberPalindromePyramid.java`](printing-patterns/NumberPalindromePyramid.java) — NumberPalindromePyramid
-- [`RightTriangle.java`](printing-patterns/RightTriangle.java) — RightTriangle
-- [`Square.java`](printing-patterns/Square.java) — Square
+_No patterns available yet._
 <!-- PATTERN-LIST:END -->
 
 </div>
