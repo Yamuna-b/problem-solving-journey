@@ -13,6 +13,7 @@
 
 <!-- PATTERN-LIST:START -->
 - [`Diamond.java`](printing-patterns/Diamond.java) — Diamond
+- [`HalfDiamonds.java`](printing-patterns/HalfDiamonds.java) — HalfDiamonds
 <!-- PATTERN-LIST:END -->
 
 </div>
