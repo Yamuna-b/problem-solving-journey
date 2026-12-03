@@ -1,4 +1,4 @@
-name: Update pattern cards
+name: Update README sections
 
 on:
   push:
@@ -17,32 +17,37 @@ jobs:
       - name: Checkout repository
         uses: actions/checkout@v4
 
-      - name: Update README pattern cards
+      - name: Update README sections
         run: |
           python3 - <<'EOF'
           from pathlib import Path
 
-          folder = Path("printing-patterns")
           readme = Path("README.md")
-
-          files = sorted(folder.glob("*.java")) if folder.exists() else []
+          text = readme.read_text()
 
           colors = [
               "blue", "green", "orange", "purple", "red",
               "yellowgreen", "blueviolet", "critical", "informational"
           ]
 
-          if files:
+          def make_cards(folder_name):
+              folder = Path(folder_name)
+              files = sorted(folder.glob("*.java")) if folder.exists() else []
+
+              if not files:
+                  return ""
+
               cards = []
               row = []
 
               for index, file in enumerate(files):
                   name = file.stem.replace("_", " ")
                   color = colors[index % len(colors)]
+
                   badge = (
-                      f"https://img.shields.io/badge/"
+                      "https://img.shields.io/badge/"
                       f"{name.replace(' ', '_')}-{color}"
-                      f"?style=for-the-badge"
+                      "?style=for-the-badge"
                   )
 
                   card = (
@@ -61,27 +66,35 @@ jobs:
 
               if row:
                   while len(row) < 3:
-                      row.append('<td></td>')
+                      row.append("<td></td>")
                   cards.append("<tr>" + "".join(row) + "</tr>")
 
-              content = "<table>\n" + "\n".join(cards) + "\n</table>"
-          else:
-              content = "_No patterns available yet._"
+              return "<table>\n" + "\n".join(cards) + "\n</table>"
 
-          start = "<!-- PATTERN-CARDS:START -->"
-          end = "<!-- PATTERN-CARDS:END -->"
+          def replace_section(text, section_name, content):
+              start = f"<!-- {section_name}:START -->"
+              end = f"<!-- {section_name}:END -->"
 
-          text = readme.read_text()
-          new_section = f"{start}\n{content}\n{end}"
+              if start in text and end in text:
+                  before = text.split(start)[0]
+                  after = text.split(end)[1]
+                  return before + start + "\n" + content + "\n" + end + after
 
-          if start in text and end in text:
-              before = text.split(start)[0]
-              after = text.split(end)[1]
-              updated = before + new_section + after
-          else:
-              updated = text.rstrip() + "\n\n" + new_section + "\n"
+              return text
 
-          readme.write_text(updated)
+          text = replace_section(
+              text,
+              "PATTERN-CARDS",
+              make_cards("printing-patterns")
+          )
+
+          text = replace_section(
+              text,
+              "PROBLEM-CARDS",
+              make_cards("problems")
+          )
+
+          readme.write_text(text)
           EOF
 
       - name: Commit updated README
@@ -93,6 +106,6 @@ jobs:
             echo "No README changes"
           else
             git add README.md
-            git commit -m "Update pattern cards automatically"
+            git commit -m "Update README sections automatically"
             git push
           fi
