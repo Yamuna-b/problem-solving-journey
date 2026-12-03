@@ -18,6 +18,12 @@
 </table>
 <!-- PATTERN-CARDS:END -->
 
+## Problems
+
+<!-- PROBLEM-CARDS:START -->
+_No problems available yet._
+<!-- PROBLEM-CARDS:END -->
+
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2575fc,100:6a11cb&height=120&section=footer" width="100%" />
 
 </div>
