@@ -21,6 +21,9 @@
 ## Problems
 
 <!-- PROBLEM-CARDS:START -->
+<table>
+<tr><td align="center"><a href="problems/PalindromeNumber.java"><img src="https://img.shields.io/badge/PalindromeNumber-blue?style=for-the-badge" alt="PalindromeNumber" /></a><br/><sub>✨ PalindromeNumber</sub></td><td></td><td></td></tr>
+</table>
 <!-- PROBLEM-CARDS:END -->
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2575fc,100:6a11cb&height=120&section=footer" width="100%" />
