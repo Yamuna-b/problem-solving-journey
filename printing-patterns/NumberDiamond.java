@@ -25,7 +25,7 @@ class Main {
             for(int c = 1; c <= 2*r-1; c++){
                 System.out.print(c <= r ? r-c+1 : c-r+1);
             }        
-            System.out.println(" ");
+            System.out.println();
         }
     }
 }
